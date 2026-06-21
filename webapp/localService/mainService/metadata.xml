@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SUPPORT',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Support.v1" Alias="SAP__support"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd.zsd_pp_9003n.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="ZCDS_PP_9003_I04_NType">
+                <Key>
+                    <PropertyRef Name="ManufacturingOrder"/>
+                    <PropertyRef Name="ManufacturingOrderOperation_2"/>
+                    <PropertyRef Name="ProductionPlant"/>
+                    <PropertyRef Name="MfgOrderCreationDate"/>
+                    <PropertyRef Name="ShiftDefinition"/>
+                    <PropertyRef Name="Operator"/>
+                </Key>
+                <Property Name="ManufacturingOrder" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="ManufacturingOrderOperation_2" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="ProductionPlant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="MfgOrderCreationDate" Type="Edm.Date" Nullable="false"/>
+                <Property Name="ShiftDefinition" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="Operator" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="Operator_name" Type="Edm.String" Nullable="false" MaxLength="30"/>
+                <Property Name="YY1_ReasonforDowntime_CFM" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="YY1_ReasonforDealyDown_CFM" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="YY1_ReasonforDelayDown_CFM" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="YY1_ReasonforDelayDow4_CFM" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="YY1_ReasonforDelayDow5_CFM" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="code1_desc" Type="Edm.String" Nullable="false" MaxLength="29"/>
+                <Property Name="code2_desc" Type="Edm.String" Nullable="false" MaxLength="29"/>
+                <Property Name="code3_desc" Type="Edm.String" Nullable="false" MaxLength="29"/>
+                <Property Name="code4_desc" Type="Edm.String" Nullable="false" MaxLength="29"/>
+                <Property Name="code5_desc" Type="Edm.String" Nullable="false" MaxLength="29"/>
+                <Property Name="Downtime1" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="2"/>
+                <Property Name="Downtime2" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="2"/>
+                <Property Name="Downtime3" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="2"/>
+                <Property Name="Downtime4" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="2"/>
+                <Property Name="Downtime5" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="2"/>
+                <Property Name="ProductionUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="planned_qty" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="ConfirmationUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="yield_qty" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="Shift_available_time" Type="Edm.Decimal" Nullable="false" Precision="6"/>
+                <Property Name="Total_Downtime" Type="Edm.Decimal" Nullable="false" Precision="14" Scale="2"/>
+                <Property Name="routing_setup_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="routing_setup" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="routing_machine_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="routing_machine" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="routing_labour_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="routing_labour" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="setup_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="setup" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="machine_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="machine" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="labour_unit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="labour" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3"/>
+                <Property Name="Actual_production_Time" Type="Edm.Decimal" Nullable="false" Precision="31" Scale="3"/>
+                <Property Name="Actual_available_time" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="3"/>
+                <Property Name="Efficiency" Type="Edm.Decimal" Nullable="false" Precision="10" Scale="3"/>
+            </EntityType>
+            <EntityContainer Name="Container">
+                <EntitySet Name="ZCDS_PP_9003_I04_N" EntityType="com.sap.gateway.srvd.zsd_pp_9003n.v0001.ZCDS_PP_9003_I04_NType"/>
+            </EntityContainer>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ManufacturingOrder">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Manufacturing Order"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Manufacturing Order ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ManufacturingOrderOperation_2">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Operation or Phase"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Operation or Phase Number"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ProductionPlant">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Production Plant"/>
+                <Annotation Term="SAP__common.Heading" String="PrPl."/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=PWWRK"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ShiftDefinition">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Shift Definition"/>
+                <Annotation Term="SAP__common.Heading" String="Shift"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=KAPTPROG"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ProductionUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Production Unit"/>
+                <Annotation Term="SAP__common.Heading" String="UoM"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Production Unit of Measure"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/planned_qty">
+                <Annotation Term="SAP__measures.Unit" Path="ProductionUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/ConfirmationUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Confirmation Unit"/>
+                <Annotation Term="SAP__common.Heading" String="Un"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Confirmation Unit of Measure"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=RU_VORME"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/yield_qty">
+                <Annotation Term="SAP__measures.Unit" Path="ConfirmationUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_setup_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_setup">
+                <Annotation Term="SAP__measures.Unit" Path="routing_setup_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_machine_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_machine">
+                <Annotation Term="SAP__measures.Unit" Path="routing_machine_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_labour_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/routing_labour">
+                <Annotation Term="SAP__measures.Unit" Path="routing_labour_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/setup_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/setup">
+                <Annotation Term="SAP__measures.Unit" Path="setup_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/machine_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/machine">
+                <Annotation Term="SAP__measures.Unit" Path="machine_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/labour_unit">
+                <Annotation Term="SAP__common.IsUnit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/labour">
+                <Annotation Term="SAP__measures.Unit" Path="labour_unit"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType">
+                <Annotation Term="SAP__common.Label" String="Operatorwise efficiency report"/>
+                <Annotation Term="SAP__UI.LineItem">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plant"/>
+                            <PropertyValue Property="Value" Path="ProductionPlant"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Date"/>
+                            <PropertyValue Property="Value" Path="MfgOrderCreationDate"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Shift"/>
+                            <PropertyValue Property="Value" Path="ShiftDefinition"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Operator Code"/>
+                            <PropertyValue Property="Value" Path="Operator"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Operator Name"/>
+                            <PropertyValue Property="Value" Path="Operator_name"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 1 Description"/>
+                            <PropertyValue Property="Value" Path="code1_desc"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 2 Description"/>
+                            <PropertyValue Property="Value" Path="code2_desc"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 3 Description"/>
+                            <PropertyValue Property="Value" Path="code3_desc"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 4 Description"/>
+                            <PropertyValue Property="Value" Path="code4_desc"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 5 Description"/>
+                            <PropertyValue Property="Value" Path="code5_desc"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Unit"/>
+                            <PropertyValue Property="Value" Path="ProductionUnit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Unit"/>
+                            <PropertyValue Property="Value" Path="ConfirmationUnit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Shift Available Time"/>
+                            <PropertyValue Property="Value" Path="Shift_available_time"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Setup Unit"/>
+                            <PropertyValue Property="Value" Path="routing_setup_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Machine Unit"/>
+                            <PropertyValue Property="Value" Path="routing_machine_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Labour Unit"/>
+                            <PropertyValue Property="Value" Path="routing_labour_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Setup Unit"/>
+                            <PropertyValue Property="Value" Path="setup_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Machine Unit"/>
+                            <PropertyValue Property="Value" Path="machine_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Labour Unit"/>
+                            <PropertyValue Property="Value" Path="labour_unit"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 1"/>
+                            <PropertyValue Property="Value" Path="Downtime1"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 2"/>
+                            <PropertyValue Property="Value" Path="Downtime2"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 3"/>
+                            <PropertyValue Property="Value" Path="Downtime3"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 4"/>
+                            <PropertyValue Property="Value" Path="Downtime4"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Downtime 5"/>
+                            <PropertyValue Property="Value" Path="Downtime5"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Planned Qty"/>
+                            <PropertyValue Property="Value" Path="planned_qty"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Prod. Qty"/>
+                            <PropertyValue Property="Value" Path="yield_qty"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Setup"/>
+                            <PropertyValue Property="Value" Path="routing_setup"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Machine"/>
+                            <PropertyValue Property="Value" Path="routing_machine"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Routing Labour"/>
+                            <PropertyValue Property="Value" Path="routing_labour"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Setup Time"/>
+                            <PropertyValue Property="Value" Path="setup"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Machine Time"/>
+                            <PropertyValue Property="Value" Path="machine"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Labour Time"/>
+                            <PropertyValue Property="Value" Path="labour"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Actual Production Time"/>
+                            <PropertyValue Property="Value" Path="Actual_production_Time"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Total Downtime"/>
+                            <PropertyValue Property="Value" Path="Total_Downtime"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Actual Available Time"/>
+                            <PropertyValue Property="Value" Path="Actual_available_time"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Efficiency (%)"/>
+                            <PropertyValue Property="Value" Path="Efficiency"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>ProductionPlant</PropertyPath>
+                        <PropertyPath>MfgOrderCreationDate</PropertyPath>
+                        <PropertyPath>ShiftDefinition</PropertyPath>
+                        <PropertyPath>Operator</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZCDS_PP_9003_I04_N">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="FilterExpressionRestrictions">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="planned_qty"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="yield_qty"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="routing_setup"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="routing_machine"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="routing_labour"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="setup"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="machine"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="labour"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__CodeList.UnitsOfMeasure">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="CollectionPath" String="UnitsOfMeasure"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__support.TechnicalInfoLinks">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="FunctionImport" String="GetTechnicalInfoLinks"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="20000"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="20000"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="TextDirectionLayout" Bool="true"/>
+                        <PropertyValue Property="Treeview" Bool="true"/>
+                        <PropertyValue Property="UploadToFileShare" Bool="true"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/MfgOrderCreationDate">
+                <Annotation Term="SAP__common.Label" String="Posting Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/Operator">
+                <Annotation Term="SAP__common.Label" String="Operator"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/YY1_ReasonforDowntime_CFM">
+                <Annotation Term="SAP__common.Label" String="Reason for Dealy/Downtime 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/YY1_ReasonforDealyDown_CFM">
+                <Annotation Term="SAP__common.Label" String="Reason for Dealy/Downtime 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/YY1_ReasonforDelayDown_CFM">
+                <Annotation Term="SAP__common.Label" String="Reason for Delay/Downtime 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/YY1_ReasonforDelayDow4_CFM">
+                <Annotation Term="SAP__common.Label" String="Reason for Delay/Downtime 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZCDS_PP_9003_I04_NType/YY1_ReasonforDelayDow5_CFM">
+                <Annotation Term="SAP__common.Label" String="Reason for Delay/Downtime 5"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
